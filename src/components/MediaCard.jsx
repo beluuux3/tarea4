@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import placeholderImg from "../images/placeholder.png";
 
 export default function MediaCard({ item, onClick }) {
   const [imageError, setImageError] = useState(false);
@@ -24,7 +25,7 @@ export default function MediaCard({ item, onClick }) {
             />
           ) : (
             <img
-              src="/src/images/placeholder.png"
+              src={placeholderImg}
               alt={item.title}
               className="w-full h-full object-cover"
               loading="lazy"

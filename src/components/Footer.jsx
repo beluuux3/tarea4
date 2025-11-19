@@ -1,5 +1,11 @@
 import React from "react";
 import { Link } from "react-router-dom";
+import facebookIcon from "../images/social/facebook-white.svg";
+import twitterIcon from "../images/social/twitter-white.svg";
+import instagramIcon from "../images/social/instagram-white.svg";
+import appStoreIcon from "../images/store/app-store.svg";
+import playStoreIcon from "../images/store/play-store.svg";
+import windowsStoreIcon from "../images/store/windows-store.svg";
 
 export default function Footer() {
   return (
@@ -44,33 +50,21 @@ export default function Footer() {
                 className="hover:opacity-80 transition-opacity"
                 aria-label="Facebook"
               >
-                <img
-                  src="/src/images/social/facebook-white.svg"
-                  alt="Facebook"
-                  className="h-8 w-8"
-                />
+                <img src={facebookIcon} alt="Facebook" className="h-8 w-8" />
               </a>
               <a
                 href="#"
                 className="hover:opacity-80 transition-opacity"
                 aria-label="Twitter"
               >
-                <img
-                  src="/src/images/social/twitter-white.svg"
-                  alt="Twitter"
-                  className="h-8 w-8"
-                />
+                <img src={twitterIcon} alt="Twitter" className="h-8 w-8" />
               </a>
               <a
                 href="#"
                 className="hover:opacity-80 transition-opacity"
                 aria-label="Instagram"
               >
-                <img
-                  src="/src/images/social/instagram-white.svg"
-                  alt="Instagram"
-                  className="h-8 w-8"
-                />
+                <img src={instagramIcon} alt="Instagram" className="h-8 w-8" />
               </a>
             </div>
           </div>
@@ -85,22 +79,14 @@ export default function Footer() {
                 className="hover:opacity-80 transition-opacity"
                 aria-label="Descargar en App Store"
               >
-                <img
-                  src="/src/images/store/app-store.svg"
-                  alt="App Store"
-                  className="h-10"
-                />
+                <img src={appStoreIcon} alt="App Store" className="h-10" />
               </a>
               <a
                 href="#"
                 className="hover:opacity-80 transition-opacity"
                 aria-label="Descargar en Play Store"
               >
-                <img
-                  src="/src/images/store/play-store.svg"
-                  alt="Play Store"
-                  className="h-10"
-                />
+                <img src={playStoreIcon} alt="Play Store" className="h-10" />
               </a>
               <a
                 href="#"
@@ -108,7 +94,7 @@ export default function Footer() {
                 aria-label="Descargar en Windows Store"
               >
                 <img
-                  src="/src/images/store/windows-store.svg"
+                  src={windowsStoreIcon}
                   alt="Windows Store"
                   className="h-10"
                 />

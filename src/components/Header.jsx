@@ -1,5 +1,6 @@
 import React from "react";
 import { Link, useLocation } from "react-router-dom";
+import logoImg from "../images/logo-gray.png";
 
 export default function Header() {
   const location = useLocation();
@@ -15,11 +16,7 @@ export default function Header() {
           to="/"
           className="mb-4 md:mb-0 hover:opacity-80 transition-opacity"
         >
-          <img
-            src="/src/images/logo-gray.png"
-            alt="DEMO Streaming"
-            className="h-10 md:h-12"
-          />
+          <img src={logoImg} alt="DEMO Streaming" className="h-10 md:h-12" />
         </Link>
 
         <nav>

@@ -1,4 +1,5 @@
 import React, { useState, useEffect } from "react";
+import placeholderImg from "../images/placeholder.png";
 
 export default function HeroCarousel({ movies }) {
   const [currentIndex, setCurrentIndex] = useState(0);
@@ -16,8 +17,7 @@ export default function HeroCarousel({ movies }) {
   if (movies.length === 0) return null;
 
   const currentMovie = movies[currentIndex];
-  const posterUrl =
-    currentMovie.images?.["Poster Art"]?.url || "/src/images/placeholder.png";
+  const posterUrl = currentMovie.images?.["Poster Art"]?.url || placeholderImg;
 
   return (
     <div className="relative w-full h-[400px] md:h-[500px] overflow-hidden rounded-lg">
@@ -26,7 +26,7 @@ export default function HeroCarousel({ movies }) {
         alt={currentMovie.title}
         className="w-full h-full object-cover"
         onError={(e) => {
-          e.target.src = "/src/images/placeholder.png";
+          e.target.src = placeholderImg;
         }}
       />
 

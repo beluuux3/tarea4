@@ -26,7 +26,7 @@ export const useFetchData = () => {
     const fetchData = async () => {
       dispatch({ type: "FETCH_INIT" });
       try {
-        const response = await fetch("/src/data/sample.json");
+        const response = await fetch("/sample.json");
         if (!response.ok) {
           throw new Error("No se pudo cargar los datos");
         }
